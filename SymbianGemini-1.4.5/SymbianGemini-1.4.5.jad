@@ -1,0 +1,11 @@
+MIDlet-Name: Gemini
+MIDlet-Version: 1.4.5
+MIDlet-Vendor: NokiaGemini
+MIDlet-Description: Unofficial chat app for Google Gemini
+MIDlet-1: Gemini,/icon.png,gem.GeminiMidlet
+MIDlet-Icon: /icon.png
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Permissions-Opt: javax.microedition.io.Connector.https, javax.microedition.io.Connector.file.read
+MIDlet-Jar-URL: SymbianGemini-1.4.5.jar
+MIDlet-Jar-Size: 413080
