@@ -18,7 +18,7 @@ This is an unofficial project not affiliated with Google.
 
 ## Installation
 
-1. Install [TLS 1.2 for symbian](https://nnproject.cc/tls/) and check "CA certificates" during when prompted. (follow instructions on nnproject website)
+1. Install the correct [TLS 1.2 for symbian](https://nnproject.cc/tls/) and check "CA certificates" during when prompted. (follow instructions on nnproject website)
 2. Install the Symbian Gemini **.jar** from the [latest release](https://github.com/joemama2138/symbian-gemini/releases/latest).
 3. Enter you Gemini API key in the app.
  
