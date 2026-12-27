@@ -1,0 +1,14 @@
+-injars build/in.jar
+-outjars build/out.jar
+-libraryjars lib/cldc.jar
+-libraryjars lib/midp.jar
+-libraryjars lib/jsr75.jar(javax/**)
+-microedition
+-target 1.3
+-dontoptimize
+-dontusemixedcaseclassnames
+-repackageclasses 'g'
+-allowaccessmodification
+-dontnote
+-printmapping build/mapping.txt
+-keep public class gem.GeminiMidlet extends javax.microedition.midlet.MIDlet
